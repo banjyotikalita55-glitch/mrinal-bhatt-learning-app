@@ -51,10 +51,14 @@ const library: Resource[] = [
 ]
 
 const trustedSources = [
+  { title: 'Khan Academy', label: 'Free lessons & practice', detail: 'Free self-paced lessons and practice in maths, science, computing, and more.', href: 'https://www.khanacademy.org/', icon: '▶', tone: 'mint' },
   { title: 'NCERT Textbooks', label: 'Official textbooks', detail: 'Find the official textbook PDFs by class, subject, and language.', href: 'https://ncert.nic.in/textbook.php', icon: '▤', tone: 'violet' },
   { title: 'ePathshala', label: 'Books & learning', detail: 'NCERT digital textbooks and learning materials for school students.', href: 'https://epathshala.nic.in/', icon: '▧', tone: 'mint' },
   { title: 'DIKSHA', label: 'Digital learning', detail: 'Explore curriculum-linked digital lessons and resources.', href: 'https://diksha.gov.in/explore', icon: '✳', tone: 'amber' },
   { title: 'CBSE Academic', label: 'Curriculum & sample papers', detail: 'Official curriculum, sample question papers, and assessment resources.', href: 'https://cbseacademic.nic.in/', icon: '⌗', tone: 'blue' },
+  { title: 'JEE Main · NTA', label: 'Official exam portal', detail: 'Exam notices, information bulletins, and candidate resources from NTA.', href: 'https://jeemain.nta.nic.in/', icon: '◎', tone: 'violet' },
+  { title: 'NEET UG · NTA', label: 'Official exam portal', detail: 'NEET UG notices, information, and official candidate resources.', href: 'https://neet.nta.nic.in/', icon: '✳', tone: 'mint' },
+  { title: 'CUET UG · NTA', label: 'Official exam portal', detail: 'CUET UG notifications, syllabus, and official examination resources.', href: 'https://cuet.nta.nic.in/', icon: '▤', tone: 'amber' },
   { title: 'JEE Advanced Archive', label: 'Past exam papers', detail: 'Browse official JEE Advanced past question papers and answer keys.', href: 'https://jeeadv.ac.in/archive.html', icon: '◎', tone: 'rose' },
   { title: 'National Testing Agency', label: 'Entrance exams', detail: 'Official notices and exam information for NTA-conducted entrance tests.', href: 'https://nta.ac.in/', icon: '↗', tone: 'blue' },
 ]

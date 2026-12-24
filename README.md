@@ -22,7 +22,7 @@ The app shell is cached for basic offline startup after the first successful vis
 
 ## Study resources and publishing
 
-The resource shelf includes sample in-app items and links to official NCERT, ePathshala, DIKSHA, CBSE Academic, JEE Advanced, and NTA portals. It links learners to source sites rather than copying their books, PDFs, or question banks. Add only content that is openly licensed or that you have permission to distribute; check the source’s current terms before redistributing material.
+The resource shelf includes sample in-app items and links to free Khan Academy lessons and official NCERT, ePathshala, DIKSHA, CBSE Academic, JEE Main, NEET UG, CUET UG, JEE Advanced, and NTA portals. It links learners to source sites rather than copying their books, PDFs, or question banks. Add only content that is openly licensed or that you have permission to distribute; check the source’s current terms before redistributing material.
 
 The doubt-solver currently uses example responses in the browser. It is not connected to a hosted AI model or student-data backend.
 
