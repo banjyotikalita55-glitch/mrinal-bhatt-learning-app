@@ -49,6 +49,7 @@ test('exposes an installable app manifest and official resource links', async ({
   })
   expect(manifest.name).toContain('Mrinal')
   expect(manifest.icons.some((icon: { sizes: string }) => icon.sizes === '192x192')).toBe(true)
+  expect(manifest.icons.some((icon: { sizes: string; type: string }) => icon.sizes === '512x512' && icon.type === 'image/png')).toBe(true)
 
   await page.getByRole('button', { name: /Resources/ }).click()
   const sourceLinks = page.locator('.source-card a')

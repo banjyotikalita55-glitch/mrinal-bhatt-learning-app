@@ -3,8 +3,8 @@ const APP_ROOT = new URL('./', self.location.href).pathname
 const APP_SHELL = [
   APP_ROOT,
   `${APP_ROOT}manifest.webmanifest`,
-  `${APP_ROOT}icon-192.svg`,
-  `${APP_ROOT}icon-512.svg`,
+  `${APP_ROOT}icon-192.png`,
+  `${APP_ROOT}icon-512.png`,
 ]
 
 self.addEventListener('install', (event) => {
