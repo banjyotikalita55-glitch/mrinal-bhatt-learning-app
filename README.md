@@ -16,7 +16,7 @@ npm run build
 npm run preview
 ```
 
-Deploy the contents of `dist/` to a static host that serves the site over HTTPS. The included GitHub Actions workflow publishes this repository to GitHub Pages after pushes to `main`. Chrome can then offer **Install app**; visitors can use **Share** to share the hosted URL. The development preview link is temporary and is not a permanent public website.
+Deploy the contents of `dist/` to a static host that serves the site over HTTPS. For GitHub Pages, first enable Pages in **Settings → Pages** and select **GitHub Actions** as the build source; then the included workflow publishes after pushes to `main`. Chrome can then offer **Install app**; visitors can use **Share** to share the hosted URL. The development preview link is temporary and is not a permanent public website.
 
 The app shell is cached for basic offline startup after the first successful visit. External portals and any online content still require a network connection.
 
